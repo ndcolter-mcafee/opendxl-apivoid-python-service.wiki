@@ -1,0 +1,1 @@
+The APIVoid DXL Python service exposes access to the [APIVoid Services](https://app.apivoid.com/) via the [Data Exchange Layer](http://www.mcafee.com/us/solutions/data-exchange-layer.aspx) (DXL) fabric.
