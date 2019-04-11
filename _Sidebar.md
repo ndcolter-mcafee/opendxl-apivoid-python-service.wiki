@@ -30,7 +30,7 @@
 **Examples**
 
 * Basic
-  * [IP Address Reputation](IP Reputation)
-  * [Stats Remained](Stats Remained)
+  * [IP Address Reputation](IP-Reputation)
+  * [Stats Remained](Stats-Remained)
  
 
