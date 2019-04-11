@@ -16,17 +16,16 @@
 
 **Service Methods**
 
-    * [Overview](Service-Methods)
-
-      * [IP Address Reputation](Service-Methods#ip-reputation)
-      * [Domain Reputation](Service-Methods#domain-reputation)
-      * [DNS Lookup](Service-Methods#dns-lookup)
-      * [SSL Information](Service-Methods#ssl-info)
-      * [ThreatLog](Service-Methods#threatlog)
-      * [Email Verification](Service-Methods#email-verify)
-      * [Domain Age](Service-Methods#domain-age)
-      * [Parked Domain](Service-Methods#parked-domain)
-      * [Stats Remained](Service-Methods#stats-remained)
+  * [Overview](Service-Methods)
+    * [IP Address Reputation](Service-Methods#ip-reputation)
+    * [Domain Reputation](Service-Methods#domain-reputation)
+    * [DNS Lookup](Service-Methods#dns-lookup)
+    * [SSL Information](Service-Methods#ssl-info)
+    * [ThreatLog](Service-Methods#threatlog)
+    * [Email Verification](Service-Methods#email-verify)
+    * [Domain Age](Service-Methods#domain-age)
+    * [Parked Domain](Service-Methods#parked-domain)
+    * [Stats Remained](Service-Methods#stats-remained)
 
 **Examples**
 
