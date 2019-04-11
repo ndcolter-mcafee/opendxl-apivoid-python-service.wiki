@@ -17,6 +17,7 @@
 **Service Methods**
 
     * [Overview](Service-Methods)
+
       * [IP Address Reputation](Service-Methods#ip-reputation)
       * [Domain Reputation](Service-Methods#domain-reputation)
       * [DNS Lookup](Service-Methods#dns-lookup)
